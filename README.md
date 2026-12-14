@@ -34,15 +34,13 @@ Ottimizzazione del trasporto in quota:
 
 ### 5. Conformità Normativa (D.Lgs. 152/2006)
 Modulo di controllo automatico per la conformità allo stoccaggio temporaneo:
-*   **Monitoraggio Volumico**: Calcolo del giorno in cui si supera il limite di **30 m³** di stoccaggio.
+*   **Monitoraggio Volumetrico**: Calcolo del giorno in cui si supera il limite di **30 m³** di stoccaggio.
 *   **Monitoraggio Temporale**: Verifica rispetto al limite di giacenza massima (**90 giorni** / 3 mesi).
 *   **Alert e Violazioni**: Evidenziazione visiva (segnali di allarme) in caso di superamento dei limiti di legge, indicando il "Giorno Critico" per lo svuotamento obbligatorio.
 
 ---
 
 ## Struttura del Progetto
-
-Il file è monolitico (HTML + CSS + JS in uno) per semplicità di portabilità.
 
 Layout a griglia con pannello di configurazione a sinistra e dashboard risultati a destra.
 
